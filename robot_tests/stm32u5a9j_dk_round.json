@@ -1,0 +1,68 @@
+{
+  "screen": {
+    "type": "round",
+    "diameter_mm": 65,
+    "resolution_px": 480,
+    "origin": "top_left",
+    "offset_mm": { "x": 0.0, "y": 0.0 },
+    "scale_mm_per_px": 0.1354
+  },
+
+  "zones_mm": {
+    "LED": {
+      "xmin": 39.9,
+      "xmax": 58.9,
+      "ymin": 16.3,
+      "ymax": 35.2
+    },
+
+    "OSPI_NOR": {
+      "xmin": 4.3,
+      "xmax": 23.7,
+      "ymin": 0.0,
+      "ymax": 16.3
+    },
+
+    "ToF": {
+      "xmin": 4.3,
+      "xmax": 23.7,
+      "ymin": 16.3,
+      "ymax": 35.2
+    },
+
+    "eMMC": {
+      "xmin": 23.7,
+      "xmax": 39.9,
+      "ymin": 6.8,
+      "ymax": 25.7
+    },
+
+    "HSPI": {
+      "xmin": 39.9,
+      "xmax": 58.9,
+      "ymin": 0.0,
+      "ymax": 16.3
+    },
+
+    "TouchScreen": {
+      "xmin": 21.0,
+      "xmax": 39.9,
+      "ymin": 25.7,
+      "ymax": 45.4
+    },
+
+    "LCD": {
+      "xmin": 21.0,
+      "xmax": 39.9,
+      "ymin": 48.0,
+      "ymax": 65.0
+    },
+
+    "ES": {
+      "xmin": 4.3,
+      "xmax": 23.7,
+      "ymin": 35.2,
+      "ymax": 54.2
+    }
+  }
+}

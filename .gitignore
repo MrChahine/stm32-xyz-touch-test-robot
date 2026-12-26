@@ -1,0 +1,18 @@
+# STM32CubeIDE build output
+firmware/Debug/
+firmware/Release/
+.metadata/
+*.launch
+
+# Python / Robot Framework output
+.venv/
+__pycache__/
+log.html
+report.html
+output.xml
+*.bin
+
+# Local configuration and files that belong to ST
+robot_tests/test_config.ini
+robot_tests/target/
+robot_for_stm32/
